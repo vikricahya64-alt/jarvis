@@ -1,5 +1,5 @@
 {
- "exported_at": "2026-11-06T09:20:57.785957Z",
+ "exported_at": "2026-12-07T11:29:17.518863Z",
  "method": "per-table JSON (wrangler d1 export is blocked by FTS5)",
  "skipped_virtual": [
   "_cf_KV",
@@ -135,10 +135,10 @@
    },
    {
     "owner_id": 6812604983,
-    "last_interaction": 1791904807914,
-    "last_heartbeat": 1791904807914,
+    "last_interaction": 1795340790404,
+    "last_heartbeat": 1795340790404,
     "source": "telegram",
-    "updated_at": 1791904807914
+    "updated_at": 1795340790404
    },
    {
     "owner_id": 8752886135,
@@ -7175,14 +7175,14 @@
     "owner_id": 6812604983,
     "stage": "idle",
     "last_heartbeat": 0,
-    "last_interaction": 1791904807914,
+    "last_interaction": 1795340790404,
     "grace_days": 30,
-    "stage1_at": 0,
-    "stage2_at": 0,
-    "executed_at": 0,
+    "stage1_at": 1794506420309,
+    "stage2_at": 1794614420508,
+    "executed_at": 1794787236058,
     "contacts_json": "[]",
     "config_json": "{\"autonomy_paused\":false}",
-    "updated_at": 1791904807914
+    "updated_at": 1795340790404
    }
   ],
   "legacy_vault_metadata": [],
@@ -9578,7 +9578,7 @@
     "quota_snapshot": 0,
     "remaining_pct": 100,
     "disabled_features": "[]",
-    "updated_at": 1793944859567
+    "updated_at": 1796623209338
    }
   ],
   "degradation_alerts": [],
@@ -11666,6 +11666,998 @@
     "covenant_hash": "4cdea98744bb3c71",
     "timestamp": 1793944859369,
     "verified": 1
+   },
+   {
+    "epoch_id": "74072179a3114610e759a4e38867ee64e6f5bcdb621033fd2e3c20ea6b9d30f6",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "ab0d865578b086a65d108a1d46884429c2c0d4331e9b8d3ca29edbef46e32736",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1793966459715,
+    "verified": 1
+   },
+   {
+    "epoch_id": "04f84d5adbf2477ba27160dddb18af857a62ef55aa4b84c5505cfce3aed36b26",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "74072179a3114610e759a4e38867ee64e6f5bcdb621033fd2e3c20ea6b9d30f6",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1793988059882,
+    "verified": 1
+   },
+   {
+    "epoch_id": "c40888df7e325e5b8096a5dabb532cacf87ff5f342896e16b43c4a2e99e0e299",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "04f84d5adbf2477ba27160dddb18af857a62ef55aa4b84c5505cfce3aed36b26",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794009659353,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f24f5e2afab09121a1e4539c1e40cf39991cc58a31ac0366ad2a071ffb7f8a45",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "c40888df7e325e5b8096a5dabb532cacf87ff5f342896e16b43c4a2e99e0e299",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794031259444,
+    "verified": 1
+   },
+   {
+    "epoch_id": "984ec7339a11dfc5c6e65ff839fd017def1e7f59fa1da36b78b6f39f42537580",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f24f5e2afab09121a1e4539c1e40cf39991cc58a31ac0366ad2a071ffb7f8a45",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794052860039,
+    "verified": 1
+   },
+   {
+    "epoch_id": "be44644561640bc67430a825f3debf13a9ca22ce6053d57622fa25e949db1cd1",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "984ec7339a11dfc5c6e65ff839fd017def1e7f59fa1da36b78b6f39f42537580",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794074459759,
+    "verified": 1
+   },
+   {
+    "epoch_id": "21a0b86e524f13eccf6770f732724c90b3d9fe6aad9ee40ff365d855c519ebd1",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "be44644561640bc67430a825f3debf13a9ca22ce6053d57622fa25e949db1cd1",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794096008953,
+    "verified": 1
+   },
+   {
+    "epoch_id": "8626ef80d0de691b7d58b38992b689f70a4887e4510eb1d1734f65c3b92fdfe8",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "21a0b86e524f13eccf6770f732724c90b3d9fe6aad9ee40ff365d855c519ebd1",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794117608932,
+    "verified": 1
+   },
+   {
+    "epoch_id": "5eceef56dfc48d7e57c78bd9904cbad106905bb1b6668e9a120792a86dacd293",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "8626ef80d0de691b7d58b38992b689f70a4887e4510eb1d1734f65c3b92fdfe8",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794139209148,
+    "verified": 1
+   },
+   {
+    "epoch_id": "c9cc4f4dbcf1a6d80deee8d41a2a7a346380f893fc827fdfe299ed58101979d9",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "5eceef56dfc48d7e57c78bd9904cbad106905bb1b6668e9a120792a86dacd293",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794160809237,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7a16bb3f01d46eb7324bb282a6b2859ff2bc1feaa953a81ee6dc3dfcceb559d3",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "c9cc4f4dbcf1a6d80deee8d41a2a7a346380f893fc827fdfe299ed58101979d9",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794182408890,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f49e5da91d8877f4e2c035262cb5a6cbe30c11ce59f36a52cdb21b7e84b75a3e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7a16bb3f01d46eb7324bb282a6b2859ff2bc1feaa953a81ee6dc3dfcceb559d3",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794204008965,
+    "verified": 1
+   },
+   {
+    "epoch_id": "e6ded31dbecdbe8a4bf8b5fafded80af66b9f69ed3943d43c10075b4190ae797",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f49e5da91d8877f4e2c035262cb5a6cbe30c11ce59f36a52cdb21b7e84b75a3e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794225609040,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7929185b7c8a790245b0d34e2174d923f6251fa80a56c104a2d170e4b6ca920c",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "e6ded31dbecdbe8a4bf8b5fafded80af66b9f69ed3943d43c10075b4190ae797",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794247209172,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b91fb404c0b4a29f37d6c0429f030ef33e83e654218453596330d248473893d9",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7929185b7c8a790245b0d34e2174d923f6251fa80a56c104a2d170e4b6ca920c",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794268808903,
+    "verified": 1
+   },
+   {
+    "epoch_id": "ef06da5e141dea8a5c5b571072c6fd47ffd79a843ece2ac76b941168e05bf5a7",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b91fb404c0b4a29f37d6c0429f030ef33e83e654218453596330d248473893d9",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794290408971,
+    "verified": 1
+   },
+   {
+    "epoch_id": "6aada51a7fa015737fb855caa723c76f8fa59d827ac0f118f04faf9787e9aea9",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "ef06da5e141dea8a5c5b571072c6fd47ffd79a843ece2ac76b941168e05bf5a7",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794312045745,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b8df875b0c6ca233a8e147f90e074f4199914104c8fd29ab7ed6fad7a44e5c2d",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "6aada51a7fa015737fb855caa723c76f8fa59d827ac0f118f04faf9787e9aea9",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794333645755,
+    "verified": 1
+   },
+   {
+    "epoch_id": "eb7f7f7d0b0ecddcdfdabd7c4b1c4e2af51e4b2b4194e9cbf1a4dee743a60b62",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b8df875b0c6ca233a8e147f90e074f4199914104c8fd29ab7ed6fad7a44e5c2d",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794355245697,
+    "verified": 1
+   },
+   {
+    "epoch_id": "5b10bd7250b4047abaa663dfa77fc363c375556659b8a7249fbd214bebe9636f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "eb7f7f7d0b0ecddcdfdabd7c4b1c4e2af51e4b2b4194e9cbf1a4dee743a60b62",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794376845782,
+    "verified": 1
+   },
+   {
+    "epoch_id": "faf8c5be469dc479e2742faa2fac71d84f806bd4ef0b0320be6134f705ee2572",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "5b10bd7250b4047abaa663dfa77fc363c375556659b8a7249fbd214bebe9636f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794398445817,
+    "verified": 1
+   },
+   {
+    "epoch_id": "0a943d5f187134400f0d790295a4181f70ec6d0c8e5125ea0ce42d5cf1145807",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "faf8c5be469dc479e2742faa2fac71d84f806bd4ef0b0320be6134f705ee2572",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794420020573,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1ae0591431cb84b7ae9e7ea2d160c09fedc97d3966c31babd34be42eac8a8f6b",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "0a943d5f187134400f0d790295a4181f70ec6d0c8e5125ea0ce42d5cf1145807",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794441620551,
+    "verified": 1
+   },
+   {
+    "epoch_id": "604f893527cb8f4df1b84aaed61ddc0c2105727d212e61fb97f90eb3da1f0276",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1ae0591431cb84b7ae9e7ea2d160c09fedc97d3966c31babd34be42eac8a8f6b",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794463220619,
+    "verified": 1
+   },
+   {
+    "epoch_id": "ed06941826e2a65bdc04beafa4b2022f31f9752391aaf81d07884c35792b86b7",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "604f893527cb8f4df1b84aaed61ddc0c2105727d212e61fb97f90eb3da1f0276",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794484820647,
+    "verified": 1
+   },
+   {
+    "epoch_id": "072aea003a12817ec6d09732333f200592a5f8cd93233efa8d24d036d3dc1aed",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "ed06941826e2a65bdc04beafa4b2022f31f9752391aaf81d07884c35792b86b7",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794506421409,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1812daf8b2f679a923f051b14c31c42eb1db4f802dbe97aa8ca6d2bac79aa1cf",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "072aea003a12817ec6d09732333f200592a5f8cd93233efa8d24d036d3dc1aed",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794528020705,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f027598bad027cab7eacde27bef3cd5d25165ee769f4530bc326c67cc6c7f51e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1812daf8b2f679a923f051b14c31c42eb1db4f802dbe97aa8ca6d2bac79aa1cf",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794549620577,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b7e3d887ef9766ea9f4071b091418aeb68d495c6b6e788b67aa54a58f9b2397f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f027598bad027cab7eacde27bef3cd5d25165ee769f4530bc326c67cc6c7f51e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794571220770,
+    "verified": 1
+   },
+   {
+    "epoch_id": "c47be8a98ce7024c9f9778b359c8a7d4601ff49801cf8c1f3fb7b15e4e51341e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b7e3d887ef9766ea9f4071b091418aeb68d495c6b6e788b67aa54a58f9b2397f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794592820473,
+    "verified": 1
+   },
+   {
+    "epoch_id": "e76e5b6b46423ca23b8fffe08f9db666358c1b04362a9c8585045693f1a16434",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "c47be8a98ce7024c9f9778b359c8a7d4601ff49801cf8c1f3fb7b15e4e51341e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794614421502,
+    "verified": 1
+   },
+   {
+    "epoch_id": "8c010c4798d3ab120ace996810b46f1e6459cc00c0a60f7c6f1af7e14b8ff8d9",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "e76e5b6b46423ca23b8fffe08f9db666358c1b04362a9c8585045693f1a16434",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794636032332,
+    "verified": 1
+   },
+   {
+    "epoch_id": "6bc931fe554d2d043f234a21399519ac9e427a13e44fd35cfb7d85f5d42d93d6",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "8c010c4798d3ab120ace996810b46f1e6459cc00c0a60f7c6f1af7e14b8ff8d9",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794657632366,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7b12eaea58c94467edee3e5e439a51e1da4ca4040fc3650f2cbe22f9f1dd21ac",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "6bc931fe554d2d043f234a21399519ac9e427a13e44fd35cfb7d85f5d42d93d6",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794679232570,
+    "verified": 1
+   },
+   {
+    "epoch_id": "020f779bc40ce385364c9ba8a85dc482c93e7d29988d64f86ea920944118d01f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7b12eaea58c94467edee3e5e439a51e1da4ca4040fc3650f2cbe22f9f1dd21ac",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794700832521,
+    "verified": 1
+   },
+   {
+    "epoch_id": "ca798e4c958293b1753f9987271dacb1032254e1e3bc5953e3357b387e3c87d3",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "020f779bc40ce385364c9ba8a85dc482c93e7d29988d64f86ea920944118d01f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794722432521,
+    "verified": 1
+   },
+   {
+    "epoch_id": "2fa066bba833d9226a1033292e8b5b413d64c9ad4586c3aa1c9f4baba67af9e7",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "ca798e4c958293b1753f9987271dacb1032254e1e3bc5953e3357b387e3c87d3",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794744037615,
+    "verified": 1
+   },
+   {
+    "epoch_id": "23dd46a5cfd0056d5a2de5de2bc9f0a5699fb6d11f54084b57cf03f5861dde86",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "2fa066bba833d9226a1033292e8b5b413d64c9ad4586c3aa1c9f4baba67af9e7",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794765636524,
+    "verified": 1
+   },
+   {
+    "epoch_id": "0ca7f1b2acb4cffdab55f6087183b8ac4d4ef9658b0c53e6c71d71c021722f44",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "23dd46a5cfd0056d5a2de5de2bc9f0a5699fb6d11f54084b57cf03f5861dde86",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794787237679,
+    "verified": 1
+   },
+   {
+    "epoch_id": "cbddff304911dc28a7d274fd529d10147a5d2ef94e8b2695f2fb3f503f4e949a",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "0ca7f1b2acb4cffdab55f6087183b8ac4d4ef9658b0c53e6c71d71c021722f44",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794808836594,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7a469df3763a2dff2b15d730e2956ff24b21036eb185a454af47b1130a96cc1a",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "cbddff304911dc28a7d274fd529d10147a5d2ef94e8b2695f2fb3f503f4e949a",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794830436529,
+    "verified": 1
+   },
+   {
+    "epoch_id": "d567cbfe39fc1e432d8ac35915d8acbd3f636f99ce17d5689c6e37abaf2afe87",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7a469df3763a2dff2b15d730e2956ff24b21036eb185a454af47b1130a96cc1a",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794852038585,
+    "verified": 1
+   },
+   {
+    "epoch_id": "42790e40b0a7fba55985f9cee9bb12bed31beb7dec97e74562531a884a0bf9c3",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "d567cbfe39fc1e432d8ac35915d8acbd3f636f99ce17d5689c6e37abaf2afe87",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794873638845,
+    "verified": 1
+   },
+   {
+    "epoch_id": "2c5fe0959793f2d9f1c6800813b670011512a8dba9b923f3b63d08edada197dc",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "42790e40b0a7fba55985f9cee9bb12bed31beb7dec97e74562531a884a0bf9c3",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794895238561,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f52304bf41c0aa4e60eb3bac9f7485837c1912660257126e6b81dde26c6f1d74",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "2c5fe0959793f2d9f1c6800813b670011512a8dba9b923f3b63d08edada197dc",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794916838581,
+    "verified": 1
+   },
+   {
+    "epoch_id": "2c1a343ac908e0907a3cbf8ff773f42e7469f89be94b7c0a5cb8948a36e289a7",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f52304bf41c0aa4e60eb3bac9f7485837c1912660257126e6b81dde26c6f1d74",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794938438748,
+    "verified": 1
+   },
+   {
+    "epoch_id": "c25a8115e697a11f8dc7953e86e12e736fb32fd7bc25cb17167c3601e6c239e4",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "2c1a343ac908e0907a3cbf8ff773f42e7469f89be94b7c0a5cb8948a36e289a7",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794960038703,
+    "verified": 1
+   },
+   {
+    "epoch_id": "5cbb833a13768c3ee55777002468b75b3a002f1c1977043b4f7c12b7b79249bf",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "c25a8115e697a11f8dc7953e86e12e736fb32fd7bc25cb17167c3601e6c239e4",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1794981607899,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1f77c83ff4e4650e9bfd2c4e9778b06c4c9e2fab7d011bc10d407894dec46914",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "5cbb833a13768c3ee55777002468b75b3a002f1c1977043b4f7c12b7b79249bf",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795003207932,
+    "verified": 1
+   },
+   {
+    "epoch_id": "ac73df8a9358a03f366f40650a590779a074a64f829aa41fad5fefa59633338d",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1f77c83ff4e4650e9bfd2c4e9778b06c4c9e2fab7d011bc10d407894dec46914",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795024808118,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b44d36cf135f0b6a4d041f8596646c05dad3e8872bc26658b67dc698676ddac1",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "ac73df8a9358a03f366f40650a590779a074a64f829aa41fad5fefa59633338d",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795046407982,
+    "verified": 1
+   },
+   {
+    "epoch_id": "738fd1a154bf80c6fdc1e1774d1c133f2fe386217708777527501290332000cf",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b44d36cf135f0b6a4d041f8596646c05dad3e8872bc26658b67dc698676ddac1",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795068007833,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1ae9c7b72183ce032ff2a9ac06f9065e06bbabed4df4f8fe692a8f9f2422ad02",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "738fd1a154bf80c6fdc1e1774d1c133f2fe386217708777527501290332000cf",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795089641770,
+    "verified": 1
+   },
+   {
+    "epoch_id": "664a413d607bd2705b4298051896c3f5afb5a034a78ccb0f2b1940e6d7856fd2",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1ae9c7b72183ce032ff2a9ac06f9065e06bbabed4df4f8fe692a8f9f2422ad02",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795111241837,
+    "verified": 1
+   },
+   {
+    "epoch_id": "05967a3cdec1b7208ed71ec1a7b0aa299e46485201f73b2459d8ccfe284bd29c",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "664a413d607bd2705b4298051896c3f5afb5a034a78ccb0f2b1940e6d7856fd2",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795132841801,
+    "verified": 1
+   },
+   {
+    "epoch_id": "5389ef34eff7280c83d12d002e29e5bb5d774834e95dd1363023152e842dbaf3",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "05967a3cdec1b7208ed71ec1a7b0aa299e46485201f73b2459d8ccfe284bd29c",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795154441801,
+    "verified": 1
+   },
+   {
+    "epoch_id": "cf849f536e1eb4a872be5d6b01d271eb4ae9f56d10008bfc8671bd255a12ca29",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "5389ef34eff7280c83d12d002e29e5bb5d774834e95dd1363023152e842dbaf3",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795176041792,
+    "verified": 1
+   },
+   {
+    "epoch_id": "e4f3eeac9668547d822aebee982c80f53a3164711ba87bec189ca3f27da54aa1",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "cf849f536e1eb4a872be5d6b01d271eb4ae9f56d10008bfc8671bd255a12ca29",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795197641778,
+    "verified": 1
+   },
+   {
+    "epoch_id": "079a9e875f74e95f1e66f36721fa70d45ef7ddeda4e2e343f8f79daaa33a4dc0",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "e4f3eeac9668547d822aebee982c80f53a3164711ba87bec189ca3f27da54aa1",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795219245901,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7e42efd52407fb390be262a42624908248298f39aa85457250abbe3ab02606d6",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "079a9e875f74e95f1e66f36721fa70d45ef7ddeda4e2e343f8f79daaa33a4dc0",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795240845936,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7c181779c737ca9d03a50ab25cb8818f0a952225e32d94800eab303bd1dc6faf",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7e42efd52407fb390be262a42624908248298f39aa85457250abbe3ab02606d6",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795262445938,
+    "verified": 1
+   },
+   {
+    "epoch_id": "4b17992a8bed39bec989a133b865b9f390f40870e520807d954f4814d9c16dea",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7c181779c737ca9d03a50ab25cb8818f0a952225e32d94800eab303bd1dc6faf",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795284045919,
+    "verified": 1
+   },
+   {
+    "epoch_id": "c56f8c742e7d91ec9b0c2931a103dfd8a1962c10025beb02eb41f45c74c28293",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "4b17992a8bed39bec989a133b865b9f390f40870e520807d954f4814d9c16dea",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795305645840,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b3d682bcb0770dc73d6e8585ca0850faa879d1f594136be59a8fc93cb87efc4e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "c56f8c742e7d91ec9b0c2931a103dfd8a1962c10025beb02eb41f45c74c28293",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795327228694,
+    "verified": 1
+   },
+   {
+    "epoch_id": "446365c2ab240abdade418ca2cc0e87eca65ad643c7de84032a7a6d23dc1b811",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b3d682bcb0770dc73d6e8585ca0850faa879d1f594136be59a8fc93cb87efc4e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795348828720,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7130980d6611b66a768101618959afac97a8a0687da9334f867c17d2016715e6",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "446365c2ab240abdade418ca2cc0e87eca65ad643c7de84032a7a6d23dc1b811",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795370428738,
+    "verified": 1
+   },
+   {
+    "epoch_id": "407a29a32c2b740410a819632cf34983b9bd2c8670728b84c67b9bdd95a00afd",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7130980d6611b66a768101618959afac97a8a0687da9334f867c17d2016715e6",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795392028705,
+    "verified": 1
+   },
+   {
+    "epoch_id": "56ba30ce2b02285e3585826b9f5df3a957c7cd64e03df2215277108f61123bd1",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "407a29a32c2b740410a819632cf34983b9bd2c8670728b84c67b9bdd95a00afd",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795413628996,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7eef649e7580294bc9b6b8bec6971b08ba86b94629743a829b1209ee40833055",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "56ba30ce2b02285e3585826b9f5df3a957c7cd64e03df2215277108f61123bd1",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795435229026,
+    "verified": 1
+   },
+   {
+    "epoch_id": "3ed8e7d2123012ffca8509ee0a4733abf5167e5f8c216a2686087878fc3b95c3",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7eef649e7580294bc9b6b8bec6971b08ba86b94629743a829b1209ee40833055",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795456803166,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f582e72954bf0f1b27ee7520bda27527606e834dc00eb0577263680cee2736bc",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "3ed8e7d2123012ffca8509ee0a4733abf5167e5f8c216a2686087878fc3b95c3",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795478402929,
+    "verified": 1
+   },
+   {
+    "epoch_id": "0f511961d20cfa1e732ce6bf3f48b11c89a59da8e0f1869b946ad60514109226",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f582e72954bf0f1b27ee7520bda27527606e834dc00eb0577263680cee2736bc",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795500003124,
+    "verified": 1
+   },
+   {
+    "epoch_id": "8ead57f9b9e956eb782b1b3eec964c788a06b6707fbb036f8dbde56bea2f894f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "0f511961d20cfa1e732ce6bf3f48b11c89a59da8e0f1869b946ad60514109226",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795521603077,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f29f4554b7f7994dded1331a3cf25ed83d72391c8e7e9f1e4fa022c7a67ff701",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "8ead57f9b9e956eb782b1b3eec964c788a06b6707fbb036f8dbde56bea2f894f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795543203052,
+    "verified": 1
+   },
+   {
+    "epoch_id": "14d74c122c30ab89283bab61ea0dedf00db4f2f9d9566694b774f9d5ebda8236",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f29f4554b7f7994dded1331a3cf25ed83d72391c8e7e9f1e4fa022c7a67ff701",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795564844835,
+    "verified": 1
+   },
+   {
+    "epoch_id": "6d91198d33fb5db0ca0f1b423bb762f8bbc926c1f8aa4063e168a47c861dd31c",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "14d74c122c30ab89283bab61ea0dedf00db4f2f9d9566694b774f9d5ebda8236",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795586425797,
+    "verified": 1
+   },
+   {
+    "epoch_id": "bcc93a0a7bd9d361d8218235e90a2ecb184caed45a5ffb2063c767b69f202f5a",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "6d91198d33fb5db0ca0f1b423bb762f8bbc926c1f8aa4063e168a47c861dd31c",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795608025849,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1b3f2335191f2524180b4afdf902e94565f62e4b7eeb69d4ca91144de53836f0",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "bcc93a0a7bd9d361d8218235e90a2ecb184caed45a5ffb2063c767b69f202f5a",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795629625937,
+    "verified": 1
+   },
+   {
+    "epoch_id": "8dae333665eae7b5c7db0337075e43981571ffc3c4d446e65ceafed86ef0d58c",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1b3f2335191f2524180b4afdf902e94565f62e4b7eeb69d4ca91144de53836f0",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795651225842,
+    "verified": 1
+   },
+   {
+    "epoch_id": "ba889180a4b1f2377eb195d902430c687b734ec20e3427f1b5f52276ecac53ec",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "8dae333665eae7b5c7db0337075e43981571ffc3c4d446e65ceafed86ef0d58c",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795672825865,
+    "verified": 1
+   },
+   {
+    "epoch_id": "463cb0913669db812aa01a9d5ce6989b6ccf58a131c2f1df0e3c855f1af75b3f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "ba889180a4b1f2377eb195d902430c687b734ec20e3427f1b5f52276ecac53ec",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795694425879,
+    "verified": 1
+   },
+   {
+    "epoch_id": "6d67dd755ce62f29fd8c3171fee20004e3cbb8092b8579664031cfa46724128d",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "463cb0913669db812aa01a9d5ce6989b6ccf58a131c2f1df0e3c855f1af75b3f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795716012947,
+    "verified": 1
+   },
+   {
+    "epoch_id": "341bb2514a208e8c79018349ee7ca00a2b4d3fa9748961d705f4f8195d66a0bc",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "6d67dd755ce62f29fd8c3171fee20004e3cbb8092b8579664031cfa46724128d",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795737612565,
+    "verified": 1
+   },
+   {
+    "epoch_id": "182a678c94b179c114b18e697e9d8831150be07e115ed74aca61b2ad19a27dcb",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "341bb2514a208e8c79018349ee7ca00a2b4d3fa9748961d705f4f8195d66a0bc",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795759210536,
+    "verified": 1
+   },
+   {
+    "epoch_id": "29f99fa81a28f10ea8c63997c733ac1a630d4541cde7052643e576dd20dda90e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "182a678c94b179c114b18e697e9d8831150be07e115ed74aca61b2ad19a27dcb",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795780808017,
+    "verified": 1
+   },
+   {
+    "epoch_id": "4e8124063b3e47687975e61983038b15693889c98e1cc2a0f22f76752e2f60f3",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "29f99fa81a28f10ea8c63997c733ac1a630d4541cde7052643e576dd20dda90e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795802407699,
+    "verified": 1
+   },
+   {
+    "epoch_id": "14ce7fd3e203701a9712ac51ad982f3f1debe406bc3c1a3272015a496b5e3f73",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "4e8124063b3e47687975e61983038b15693889c98e1cc2a0f22f76752e2f60f3",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795824007929,
+    "verified": 1
+   },
+   {
+    "epoch_id": "bfe58ed87c31dc5eb4996e7ee1bb979b1cf99b3120d00742653100ee39231499",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "14ce7fd3e203701a9712ac51ad982f3f1debe406bc3c1a3272015a496b5e3f73",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795845638833,
+    "verified": 1
+   },
+   {
+    "epoch_id": "67ac59314b686cbcc14c7733b2bb16eeea87d8ac776511a8ba6b4b0d9cbf4494",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "bfe58ed87c31dc5eb4996e7ee1bb979b1cf99b3120d00742653100ee39231499",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795867238940,
+    "verified": 1
+   },
+   {
+    "epoch_id": "c2067be69515c48114613c8d142ad13e9c68eda943574ced02e6907b0e061082",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "67ac59314b686cbcc14c7733b2bb16eeea87d8ac776511a8ba6b4b0d9cbf4494",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795888839064,
+    "verified": 1
+   },
+   {
+    "epoch_id": "35b55571116160f574d599368c12745bd24dd729cb72aef5ecceffe8b76d9cbf",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "c2067be69515c48114613c8d142ad13e9c68eda943574ced02e6907b0e061082",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795910438855,
+    "verified": 1
+   },
+   {
+    "epoch_id": "d58d84688959346c50cc03cb9928a91fe85a789c32ed355d5ee483db57d93dae",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "35b55571116160f574d599368c12745bd24dd729cb72aef5ecceffe8b76d9cbf",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795932038816,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f32e1dd1930f7b665f3464fde47b44cdfbb6b9dde35067b280d74d9ec1dad0f9",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "d58d84688959346c50cc03cb9928a91fe85a789c32ed355d5ee483db57d93dae",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795953639003,
+    "verified": 1
+   },
+   {
+    "epoch_id": "fc2b35afbeabd6f6101903083346a607716ca09e0f9ed5351368392fa0b3ac42",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f32e1dd1930f7b665f3464fde47b44cdfbb6b9dde35067b280d74d9ec1dad0f9",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795975249755,
+    "verified": 1
+   },
+   {
+    "epoch_id": "2b791cc6dbc5b446fdcbb2abfbe57c69a486c4b12d2682d596c554576b3206a0",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "fc2b35afbeabd6f6101903083346a607716ca09e0f9ed5351368392fa0b3ac42",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1795996849627,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b03c64ebcc017c48a9e3e7e8fbe0f1d9b18ffb8b66908464fcd84a8ee5429bc2",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "2b791cc6dbc5b446fdcbb2abfbe57c69a486c4b12d2682d596c554576b3206a0",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796018449800,
+    "verified": 1
+   },
+   {
+    "epoch_id": "e4b0fbbef38bf5a69de3b71c492693d7570b24fb23ba8193713a485e17f401a1",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b03c64ebcc017c48a9e3e7e8fbe0f1d9b18ffb8b66908464fcd84a8ee5429bc2",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796040049834,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b1f82730e694261341293f28b843927b383c8bed9333d9784d113d3072b5801c",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "e4b0fbbef38bf5a69de3b71c492693d7570b24fb23ba8193713a485e17f401a1",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796061649986,
+    "verified": 1
+   },
+   {
+    "epoch_id": "54931b2208da6710f8b38073edf25c67892b47d19c05b0fe518fa5ca313bd96e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b1f82730e694261341293f28b843927b383c8bed9333d9784d113d3072b5801c",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796083249624,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b031d4de6a08da5e40cef008c593c4d629467befd5dc631bd0b479e7ed632f1a",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "54931b2208da6710f8b38073edf25c67892b47d19c05b0fe518fa5ca313bd96e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796104853462,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b58829f7e32348604a726aa0ca12f4ba117afe6694695f34221b442256fcd337",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b031d4de6a08da5e40cef008c593c4d629467befd5dc631bd0b479e7ed632f1a",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796126453486,
+    "verified": 1
+   },
+   {
+    "epoch_id": "d2b343933955d135412cc5bc42afe83018b1850e8fc96c27ac26050cccc320dc",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b58829f7e32348604a726aa0ca12f4ba117afe6694695f34221b442256fcd337",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796148053502,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1b868eb2165a5fefe1da17795ef97517dc4910e6e1dd27d42bc7e28481710f68",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "d2b343933955d135412cc5bc42afe83018b1850e8fc96c27ac26050cccc320dc",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796169653467,
+    "verified": 1
+   },
+   {
+    "epoch_id": "cb604aa548d106b0d96676ab51e7557164b751193de15a3729b4913c4f92a809",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1b868eb2165a5fefe1da17795ef97517dc4910e6e1dd27d42bc7e28481710f68",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796191253507,
+    "verified": 1
+   },
+   {
+    "epoch_id": "84e1bb82d39d3db07f18011eaf178bf99af2615e08207605d14e1f995400398a",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "cb604aa548d106b0d96676ab51e7557164b751193de15a3729b4913c4f92a809",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796212853509,
+    "verified": 1
+   },
+   {
+    "epoch_id": "2b292da843df56300964dfbd1fbcf54de92839ed284eac668c7540d08fd7513f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "84e1bb82d39d3db07f18011eaf178bf99af2615e08207605d14e1f995400398a",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796234409614,
+    "verified": 1
+   },
+   {
+    "epoch_id": "6d23c9b3525558994edba9609ef26c86b3f59cc9e2d6e041d439c0c307973e07",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "2b292da843df56300964dfbd1fbcf54de92839ed284eac668c7540d08fd7513f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796256009581,
+    "verified": 1
+   },
+   {
+    "epoch_id": "e2278d038720bd89b29716deb9c98de898fd5a122f9d5d8242275ffdf583e7e2",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "6d23c9b3525558994edba9609ef26c86b3f59cc9e2d6e041d439c0c307973e07",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796277609616,
+    "verified": 1
+   },
+   {
+    "epoch_id": "4c8d3f94db37eb440427faf61e602cd2e112bdf71792b894fa13708a801c9d6d",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "e2278d038720bd89b29716deb9c98de898fd5a122f9d5d8242275ffdf583e7e2",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796299209621,
+    "verified": 1
+   },
+   {
+    "epoch_id": "64be66c2c3e1357f4c8996b329804416879859bd47262e9fd1883c461a977d0a",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "4c8d3f94db37eb440427faf61e602cd2e112bdf71792b894fa13708a801c9d6d",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796320809614,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7890f5c5e139e82d788b6c41e2b91213b9c78c44726da559641eb67ecfe89f04",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "64be66c2c3e1357f4c8996b329804416879859bd47262e9fd1883c461a977d0a",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796342409647,
+    "verified": 1
+   },
+   {
+    "epoch_id": "eddccfcf5e1a8a2287bc1921edc47c00b18c4b3dcd2bdd90db8381016f1ac27e",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7890f5c5e139e82d788b6c41e2b91213b9c78c44726da559641eb67ecfe89f04",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796364009611,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f8886237bf5780d3cf3bc89d9f8e283bad47a584850fb883a0a507384246d391",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "eddccfcf5e1a8a2287bc1921edc47c00b18c4b3dcd2bdd90db8381016f1ac27e",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796385641097,
+    "verified": 1
+   },
+   {
+    "epoch_id": "f6583316805ff239b6a6f4b1ca4a01a348530c8e22671691d70cf33d82567356",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f8886237bf5780d3cf3bc89d9f8e283bad47a584850fb883a0a507384246d391",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796407241109,
+    "verified": 1
+   },
+   {
+    "epoch_id": "01d7d243889a78cf21b1e8f175e0198a32648f373ea89eb6e2ba4c88aed8bb9f",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "f6583316805ff239b6a6f4b1ca4a01a348530c8e22671691d70cf33d82567356",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796428841090,
+    "verified": 1
+   },
+   {
+    "epoch_id": "e49343be238da0eb778c77c538726228490cc1c25ffa2d60531e007a3cb092e8",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "01d7d243889a78cf21b1e8f175e0198a32648f373ea89eb6e2ba4c88aed8bb9f",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796450441123,
+    "verified": 1
+   },
+   {
+    "epoch_id": "03dc73cd8d56f3e23b5d1b92a5d9ca300ce661b1c849df8281599c82dd493bca",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "e49343be238da0eb778c77c538726228490cc1c25ffa2d60531e007a3cb092e8",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796472019526,
+    "verified": 1
+   },
+   {
+    "epoch_id": "864bc3e85452abcf9c3b9816b71fe2da896aa5f26fc9531384c2fe9850d55788",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "03dc73cd8d56f3e23b5d1b92a5d9ca300ce661b1c849df8281599c82dd493bca",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796493618246,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1e7934253ef3a5fb5927d5ec85ff2052ebf544d2f4a8f1f8c27969171d0fbd43",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "864bc3e85452abcf9c3b9816b71fe2da896aa5f26fc9531384c2fe9850d55788",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796515208174,
+    "verified": 1
+   },
+   {
+    "epoch_id": "1be7dcffaff7688f2a541818600986ead12e14fd3a8e8df7782f278be15e5d76",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1e7934253ef3a5fb5927d5ec85ff2052ebf544d2f4a8f1f8c27969171d0fbd43",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796536808222,
+    "verified": 1
+   },
+   {
+    "epoch_id": "b0dedf59d404b4fb6d28fb412b685050612f702de283f39856b05f90ba60e11c",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "1be7dcffaff7688f2a541818600986ead12e14fd3a8e8df7782f278be15e5d76",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796558408162,
+    "verified": 1
+   },
+   {
+    "epoch_id": "7bc7c7b670c4622d7d6802a74527ff09275e8e15b46244b65c7529163aafcf2b",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "b0dedf59d404b4fb6d28fb412b685050612f702de283f39856b05f90ba60e11c",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796580008173,
+    "verified": 1
+   },
+   {
+    "epoch_id": "8518d97152711746ce42edc2e20b69430733ff0272504e06e2e41b9634b02270",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "7bc7c7b670c4622d7d6802a74527ff09275e8e15b46244b65c7529163aafcf2b",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796601608189,
+    "verified": 1
+   },
+   {
+    "epoch_id": "8e5b2a12be3c76262e62f88d3671c87cda90b99c90a401f08785e633d7708486",
+    "config_hash": "18dbda32aaad7ed03866fdd2c132365fd05e9eb79cd7c387244dbe7a2477a7d5",
+    "previous_epoch_hash": "8518d97152711746ce42edc2e20b69430733ff0272504e06e2e41b9634b02270",
+    "covenant_hash": "4cdea98744bb3c71",
+    "timestamp": 1796623208184,
+    "verified": 1
    }
   ],
   "quota_metrics": [],
@@ -12012,50 +13004,37 @@
     "last_retrieved": 1791259927937,
     "access_count": 11,
     "owner_id": 6812604983
-   },
-   {
-    "id": "307691dc-5140-4f39-b5f0-b96a548cbe9b",
-    "type": "fact",
-    "content": "Eksekusi cloud #37 berhasil: Uji jalur pelaporan delegasi berhasil.",
-    "tags": "[\"agent_task\",\"executor\"]",
-    "importance": 0.5,
-    "source": "agent_task",
-    "created_at": 1791296448217,
-    "expires_at": 1793948459322,
-    "last_retrieved": 0,
-    "access_count": 0,
-    "owner_id": 6812604983
    }
   ],
   "cron_locks": [
    {
     "lock_name": "cron:0 */6 * * *",
-    "locked_by": "1793944859252-nodhn44w",
-    "locked_at": 1793944859252,
+    "locked_by": "1796623207230-bo8v49l2",
+    "locked_at": 1796623207230,
     "expires_at": 0
    },
    {
     "lock_name": "cron:0 3 * * *",
-    "locked_by": "1793934059280-rzx7zk82",
-    "locked_at": 1793934059280,
+    "locked_by": "1796612407230-hlwm5jzs",
+    "locked_at": 1796612407230,
     "expires_at": 0
    },
    {
     "lock_name": "cron:0 7 * * *",
-    "locked_by": "1793948459302-ew6gobu4",
-    "locked_at": 1793948459302,
+    "locked_by": "1796626807231-z1hdetck",
+    "locked_at": 1796626807231,
     "expires_at": 0
    },
    {
     "lock_name": "cron:0 8 * * *",
-    "locked_by": "1793952059325-cj4t2mtl",
-    "locked_at": 1793952059325,
+    "locked_by": "1796630407231-q99gu58n",
+    "locked_at": 1796630407231,
     "expires_at": 0
    },
    {
     "lock_name": "cron:* * * * *",
-    "locked_by": "1793956859280-y6t22ivi",
-    "locked_at": 1793956859280,
+    "locked_by": "1796642947228-eyzjfynl",
+    "locked_at": 1796642947228,
     "expires_at": 0
    }
   ],
@@ -12391,7 +13370,7 @@
     "last_validated_at": 1789354822109,
     "disabled": 0,
     "created_at": 1789354822109,
-    "updated_at": 1793934059332
+    "updated_at": 1796612407601
    }
   ],
   "dream_cycles": [
@@ -12986,6 +13965,285 @@
     "memories_scanned": 0,
     "insights_extracted": 0,
     "archived": 5,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 67,
+    "ran_at": 1794034859416,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 68,
+    "ran_at": 1794121208601,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 69,
+    "ran_at": 1794207608612,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 70,
+    "ran_at": 1794294045898,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 71,
+    "ran_at": 1794380445384,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 72,
+    "ran_at": 1794466820411,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 73,
+    "ran_at": 1794553220509,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 74,
+    "ran_at": 1794639632001,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 75,
+    "ran_at": 1794726032126,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 76,
+    "ran_at": 1794812436400,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 77,
+    "ran_at": 1794898838704,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 78,
+    "ran_at": 1794985207591,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 79,
+    "ran_at": 1795071607537,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 80,
+    "ran_at": 1795158041360,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 81,
+    "ran_at": 1795244445999,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 82,
+    "ran_at": 1795330828399,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 83,
+    "ran_at": 1795417228415,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 84,
+    "ran_at": 1795503603242,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 85,
+    "ran_at": 1795590025530,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 86,
+    "ran_at": 1795676425502,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 87,
+    "ran_at": 1795762808222,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 88,
+    "ran_at": 1795849238449,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 89,
+    "ran_at": 1795935638484,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 90,
+    "ran_at": 1796022050729,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 91,
+    "ran_at": 1796108453174,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 92,
+    "ran_at": 1796194853196,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 93,
+    "ran_at": 1796281209545,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 94,
+    "ran_at": 1796367609643,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 95,
+    "ran_at": 1796454040617,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 96,
+    "ran_at": 1796540407798,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
+    "briefing_sent": 0,
+    "errors": 0
+   },
+   {
+    "id": 97,
+    "ran_at": 1796626807790,
+    "memories_scanned": 0,
+    "insights_extracted": 0,
+    "archived": 0,
     "briefing_sent": 0,
     "errors": 0
    }
