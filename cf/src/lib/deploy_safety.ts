@@ -136,6 +136,23 @@ export async function recordRunningVersion(env: Env): Promise<{ recorded: boolea
   }
 }
 
+/**
+ * The version ACTUALLY serving, for public status output.
+ *
+ * /healthz and /status returned a hardcoded "m9-v11.52" forever — a label
+ * that stopped tracking deploys, so the endpoints reported a build that
+ * was not serving. CF_VERSION (the version_metadata binding already read
+ * by recordRunningVersion) carries the real deployment: prefer its tag
+ * when set, else the first 8 chars of the version UUID (the same id
+ * deploy_versions keys on), else "unknown". Never invent a value.
+ */
+export function servingVersion(env: Env): string {
+  const v = env.CF_VERSION;
+  if (v?.tag) return v.tag;
+  if (v?.id) return v.id.slice(0, 8);
+  return "unknown";
+}
+
 // ---------------------------------------------------------------------
 // Version Tracking
 // ---------------------------------------------------------------------

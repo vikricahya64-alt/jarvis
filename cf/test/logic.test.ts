@@ -285,9 +285,24 @@ async function testDeploySafetyRateHonesty() {
   // successes (plus one row per retried attempt), so the denominator was
   // ~10x undercounted. The gate must correct for the write contract — and
   // must still fire on a true outage (safety not neutered).
-  const { getVersionHealth, checkAutoRevert } = await import("../src/lib/deploy_safety");
+  const { getVersionHealth, checkAutoRevert, servingVersion } = await import("../src/lib/deploy_safety");
   const { REQUEST_LOG_SAMPLE_RATE } = await import("../src/lib/resilience");
   assert.strictEqual(REQUEST_LOG_SAMPLE_RATE, 10, "reader and writer share one sampling constant");
+
+  // /healthz + /status must report the build actually serving. They used to
+  // return a hardcoded "m9-v11.52" forever — a fabricated label that ignores
+  // the CF_VERSION binding recordRunningVersion already reads.
+  assert.strictEqual(servingVersion({} as any), "unknown", "no binding → unknown, never a fake version");
+  assert.strictEqual(
+    servingVersion({ CF_VERSION: { id: "e51d2edf-9ff0-4c2a-aa11-223344556677" } } as any),
+    "e51d2edf",
+    "short version id matches deploy_versions prefix",
+  );
+  assert.strictEqual(
+    servingVersion({ CF_VERSION: { id: "e51d2edf-9ff0-4c2a-aa11-223344556677", tag: "v1.2" } } as any),
+    "v1.2",
+    "tag preferred when the platform sets one",
+  );
 
   const firstFor = async (sql: string, termFails: number, oks: number) => {
     if (sql.includes("deploy_versions")) {

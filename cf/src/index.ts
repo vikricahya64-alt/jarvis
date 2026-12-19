@@ -27,7 +27,7 @@ import { tickAutonomy } from "./lib/maestro";
 import { syncAllSessions } from "./lib/context_manager";
 import { runErrorHealLoop, recordError } from "./lib/error_monitor";
 import { runConfigOptimization } from "./lib/config_optimizer";
-import { runDeploySafetyLoop, recordRunningVersion } from "./lib/deploy_safety";
+import { runDeploySafetyLoop, recordRunningVersion, servingVersion } from "./lib/deploy_safety";
 import { runRecoveryLoop } from "./lib/recovery_loop";
 import { handleMcpRequest } from "./lib/mcp/server";
 import { probeProviders } from "./lib/providers";
@@ -216,7 +216,7 @@ export default {
         ok: true,
         ts: Date.now(),
 env: env.APP_ENV ?? "unknown",
-        version: "m9-v11.52",
+        version: servingVersion(env),
       }));
     }
 
@@ -328,7 +328,7 @@ env: env.APP_ENV ?? "unknown",
         return respond(Response.json({
           ok: true,
 ts: Date.now(),
-version: "m9-v11.52",
+version: servingVersion(env),
           systems: {
             d1: d1Ok ? "✅" : "❌",
             kv: kvOk ? "✅" : "❌",
